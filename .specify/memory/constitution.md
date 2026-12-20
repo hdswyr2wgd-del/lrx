@@ -1,50 +1,103 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+# 儿童伴读项目章程
 
-## Core Principles
+本项目为三岁孩子和陪读家长提供一本能在手机微信里打开的古诗点读书。
+家长选诗，孩子点句听读，亲子一起听讲解、看图和交流。
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+## 核心原则
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### 一、规格驱动与逐阶段确认
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+所有功能开发及后续变更必须遵循规格驱动开发流程（SDD）。
+项目负责人即本项目的发起人，拥有各阶段的最终确认权。
+每阶段完成后，执行者必须展示成果、验证结果和待决事项，停下等待负责人明确确认。
+确认仅适用于所展示的阶段和版本。提出问题、保持沉默或授予仓库权限均不代表通过。
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### 二、开发文档使用中文
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+需求、规格、计划、任务、审查意见、测试报告、发布和维护说明必须用简体中文撰写。
+命令、路径、标识符和引用原文保留原貌。首次出现的专业术语须用中文解释，
+让负责人能据此判断交付内容和验收结果。
 
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
+### 三、保护儿童和家庭隐私
 
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
+网页不得收集儿童个人信息、录音或上传照片，不申请麦克风、相机、通讯录或定位权限。
+禁止接入用户追踪、广告、第三方登录和诱导分享。
+每次推送前必须检查公开仓库的全部变更，包括文档、素材、文件名和提交信息，
+排除真实姓名、家庭照片、私人联系方式、本机个人路径、密钥及未经脱敏的私人资料。
 
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
+### 四、保证内容准确、适龄
 
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+正文、标点、署名、拼音和读音必须按家长指定版本校对，未指定时以通行统编小学语文教材为准。
+遇到异文或署名争议，必须记录依据并由负责人或家长确认。
+讲解须用孩子能理解的短句，先讲画面和意思，再讲感受，避免虚构情节、恐吓和羞辱。
 
-## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+朗读与讲解须预先制作，用统一、温柔、清楚的慢速标准普通话女声。
+批量制作前须由负责人或家长试听并认可样本。每首发布前须逐句核对文字、读音和音频对应关系，
+记录审核结果。家长的内容审核与负责人的阶段确认分别记录。
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
+### 五、手机微信体验优先
 
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+核心流程必须能在手机微信内通过固定 HTTPS 链接完成，免安装、免注册、免跳转。
+优先验证 iPhone 和 Android 竖屏体验。宽度为 360 至 430 像素时，页面不得横向溢出，
+主要点按区域至少为 48 × 48 像素，孩子无需识字或缩放即可参与点读。
+
+声音由点击触发，同一时间只播放一段。播放位置须有清楚的视觉提示，
+切换时停止旧音频，加载失败可重试，锁屏或来电后可重新点读。
+
+### 六、保持代码简洁，方便增诗
+
+古诗正文、拼音、讲解、插图和音频必须能按诗独立维护，页面和播放逻辑由各首诗共用。
+新增同类古诗时，维护者只需补充内容、资源和诗单记录，无需改动通用页面或播放逻辑。
+审查时须说明新增依赖的用途，消除逐首复制的逻辑，并以一次增诗演练验证维护说明。
+
+## 版本管理与静态托管
+
+项目使用 GitHub 仓库 hdswyr2wgd-del/lrx 管理版本。每次提交须说明变更目的，
+能追溯到对应需求或治理决定。开发中的网页改动在工作分支上验证。
+
+网站采用 GitHub Pages 免费静态托管，发布来源为 main 分支的 /docs 目录。
+该目录的更新可能触发自动发布，因此必须先取得负责人对上线版本的明确确认，
+再将对应网页变更合入并推送到 main。每次发布须记录提交版本、固定网址及可恢复的上一版本。
+
+## 开发阶段与验收
+
+下表每一行都是独立的确认节点。执行者须在阶段成果或项目对话中记录确认对象、
+负责人决定和日期。负责人要求修改时，修订后须再次提交确认。
+
+| 阶段 | 提交给负责人确认的成果 |
+| --- | --- |
+| 章程 | 项目原则、职责、阶段顺序和验收规则 |
+| 功能规格 | 用户场景、范围、需求编号、验收标准及待决事项 |
+| 需求澄清 | 逐项决定及更新后的规格，明确哪些内容进入本期 |
+| 技术计划 | 实现方案、风险、测试方式和章程符合性检查 |
+| 任务拆解 | 可追溯至需求的开发、内容审核、测试和发布任务 |
+| 一致性分析 | 规格、计划、任务间的遗漏和冲突及处理结果 |
+| 正式实现 | 按已确认任务完成的变更、可演示成果和自测结果 |
+| 代码审查 | 针对实际改动的审查记录、问题位置、影响和修复复核结果 |
+| 测试与完成度核对 | 按验收标准逐项记录通过、失败、未测和剩余工作 |
+| 发布确认 | 拟发布版本、公开内容检查结果、发布与恢复方案 |
+| 上线验收 | 实际网址、发布版本、微信真机结果和负责人验收结论 |
+
+一致性分析通过并经负责人确认后，方可开始正式编码。需求变化影响已确认成果时，
+必须回到最早受影响的阶段，更新相关文档并重新确认。已有试验页面仅作为可行性验证记录。
+
+正式开发后必须分别完成代码审查与测试。审查须覆盖需求符合性、儿童隐私、异常处理、
+播放冲突和增诗可维护性。测试须覆盖逐句与整首朗读、讲解分段重听、快速切换、
+失败重试、中断恢复及竖屏布局。修复后须复核改动并重测受影响场景。
+影响隐私、内容准确性或核心流程的问题必须在发布前解决。
+
+上线后须由妈妈使用实际手机，在维护者家庭网络以外从微信打开固定链接，
+逐首验证本期诗单和全部播放入口。记录设备、网络类型和实际结果。
+只有负责人确认线上验收通过后，才能将该版本标记为完成。
+
+## 章程治理
+
+本章程经负责人明确批准后生效。计划、审查和发布确认阶段须逐项核对适用原则。
+发现冲突时须记录受影响条款、原因和处理建议，提交负责人裁决后再推进相关工作。
+
+修订者须说明修改理由、受影响的规格与任务、版本变化及生效日期。
+经负责人批准后，更新章程、变更记录和受影响的项目文档，保留首次批准日期。
+版本采用三段式编号。删除原则或作不兼容调整时升主版本，新增原则或实质扩充规则时升次版本，
+仅修正文义、排版或错字时升修订版本。
+
+**版本** 1.0.0 | **首次批准日期** 2026-12-20 | **最后修订日期** 2026-12-20
