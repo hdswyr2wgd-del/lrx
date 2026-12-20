@@ -1,0 +1,26 @@
+# 本地环境与依赖
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+node_modules/
+dist/
+build/
+.env*
+*.log
+
+# 本地制作、试听与测试记录
+.local/
+.pytest_cache/
+coverage/
+test-results/
+playwright-report/
+
+# 编辑器和系统文件
+.DS_Store
+Thumbs.db
+*.tmp
+*.swp
+.vscode/
+.idea/

@@ -16,9 +16,9 @@
 
 目标是隔离现有试音页和正式开发，能复现目前的访问结果。
 
-- [ ] T001 从已确认的规格和方案建立 codex/poem-reader 工作分支，核对 specs/001-poem-read-along/plan.md 与 docs/index.html 的基线，记录现有测试页提交及恢复方式。
+- [X] T001 从已确认的规格和方案建立 codex/poem-reader 工作分支，核对 specs/001-poem-read-along/plan.md 与 docs/index.html 的基线，记录现有测试页提交及恢复方式。
 - [ ] T002 [P] 按 specs/001-poem-read-along/quickstart.md 预览 docs/index.html，并在 iPhone 17 微信用移动数据访问现有 Pages 试音页，记录打开、播放、停止、重播及拦截情况至 specs/001-poem-read-along/baseline.md。
-- [ ] T003 [P] 按 specs/001-poem-read-along/research.md 的语音验证条件依次完成环境复现、实际生成 2–3 个可播放的《咏鹅》候选女声样本及错音修正验证、免费公开分发核查。将各步证据、版本及结论写入 specs/001-poem-read-along/production.md。首选失败试备选，均不通过则暂停并报负责人。
+- [X] T003 [P] 按 specs/001-poem-read-along/research.md 的语音验证条件依次完成环境复现、实际生成 2–3 个可播放的《咏鹅》候选女声样本及错音修正验证、免费公开分发核查。将各步证据、版本及结论写入 specs/001-poem-read-along/production.md。首选失败试备选，均不通过则暂停并报负责人。
 
 ## 阶段 2 · 共用基础（P0）
 
