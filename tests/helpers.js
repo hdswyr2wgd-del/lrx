@@ -3,6 +3,7 @@
 const isSample = process.env.POEM_TEST_MODE !== 'release';
 const mounts = isSample ? ['/lrx/', '/lrx/preview/yong-e/'] : ['/lrx/'];
 const POEM_HASH = '#poem/yong-e';
+const poemCount = isSample ? 1 : 10;
 
 function poemUrl(mount) {
   return `${mount}${POEM_HASH}`;
@@ -22,4 +23,4 @@ async function accelerate(page, rate = 16) {
   }, rate);
 }
 
-module.exports = { isSample, mounts, POEM_HASH, poemUrl, gotoPoem, accelerate };
+module.exports = { isSample, mounts, POEM_HASH, poemCount, poemUrl, gotoPoem, accelerate };

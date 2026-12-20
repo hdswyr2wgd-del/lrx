@@ -1,6 +1,6 @@
 'use strict';
 const { test, expect } = require('playwright/test');
-const { poemUrl, gotoPoem } = require('./helpers');
+const { poemUrl, gotoPoem, poemCount } = require('./helpers');
 
 const WIDTHS = [360, 390, 430];
 
@@ -18,7 +18,7 @@ test('首页在 360/390/430 竖屏无横向溢出且卡片可点', async ({ page
   for (const width of WIDTHS) {
     await page.setViewportSize({ width, height: 844 });
     await page.goto('/lrx/');
-    await expect(page.locator('.cards .card')).toHaveCount(1);
+    await expect(page.locator('.cards .card')).toHaveCount(poemCount);
     await expectNoHorizontalOverflow(page);
     const box = await page.locator('.card').first().boundingBox();
     expect(box.height).toBeGreaterThanOrEqual(48);

@@ -1,6 +1,6 @@
 'use strict';
 const { test, expect } = require('playwright/test');
-const { mounts, poemUrl, gotoPoem } = require('./helpers');
+const { mounts, poemUrl, gotoPoem, poemCount } = require('./helpers');
 
 for (const mount of mounts) {
   test(`直达诗页并可返回首页：${mount}`, async ({ page }) => {
@@ -8,13 +8,13 @@ for (const mount of mounts) {
     await expect(page.locator('.poem-heading h1')).toHaveText('咏鹅');
     await expect(page.locator('.line')).toHaveCount(4);
     await page.locator('.back').click();
-    await expect(page.locator('.cards .card')).toHaveCount(1);
+    await expect(page.locator('.cards .card')).toHaveCount(poemCount);
   });
 }
 
 test('首页静音打开，不预载诗歌音频', async ({ page }) => {
   await page.goto('/lrx/');
-  await expect(page.locator('.cards .card')).toHaveCount(1);
+  await expect(page.locator('.cards .card')).toHaveCount(poemCount);
   const audio = page.locator('#poem-audio');
   await expect(audio).toHaveCount(1);
   expect(await audio.evaluate((el) => el.paused)).toBe(true);
@@ -33,7 +33,7 @@ test('未知诗号给出返回首页入口', async ({ page }) => {
   await expect(page.locator('.message-box')).toBeVisible();
   await expect(page.locator('.message-box p')).toHaveText('没有找到这首诗。');
   await page.locator('.message-box [data-action="retry-home"]').click();
-  await expect(page.locator('.cards .card')).toHaveCount(1);
+  await expect(page.locator('.cards .card')).toHaveCount(poemCount);
 });
 
 test('空诗单显示重试入口', async ({ page }) => {
@@ -57,7 +57,7 @@ test('诗单加载失败后可重试', async ({ page }) => {
   await page.goto('/lrx/');
   await expect(page.locator('.message-box p')).toHaveText('诗单没打开，再试一次。');
   await page.locator('.message-box [data-action="retry-home"]').click();
-  await expect(page.locator('.cards .card')).toHaveCount(1);
+  await expect(page.locator('.cards .card')).toHaveCount(poemCount);
 });
 
 test('缺图仍保留诗名、替代文字与点读功能', async ({ page }) => {
