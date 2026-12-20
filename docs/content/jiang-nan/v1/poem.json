@@ -114,38 +114,38 @@
     "cues": [
       {
         "ref": "line-1",
-        "startMs": 73,
-        "endMs": 1628
+        "startMs": 88,
+        "endMs": 1925
       },
       {
         "ref": "line-2",
-        "startMs": 2275,
-        "endMs": 3835
+        "startMs": 2624,
+        "endMs": 4455
       },
       {
         "ref": "line-3",
-        "startMs": 4487,
-        "endMs": 5964
+        "startMs": 5158,
+        "endMs": 6892
       },
       {
         "ref": "line-4",
-        "startMs": 6616,
-        "endMs": 8008
+        "startMs": 7603,
+        "endMs": 9221
       },
       {
         "ref": "line-5",
-        "startMs": 8651,
-        "endMs": 10095
+        "startMs": 9922,
+        "endMs": 11682
       },
       {
         "ref": "line-6",
-        "startMs": 10746,
-        "endMs": 12141
+        "startMs": 12388,
+        "endMs": 14003
       },
       {
         "ref": "line-7",
-        "startMs": 12783,
-        "endMs": 14183
+        "startMs": 14708,
+        "endMs": 16347
       }
     ]
   },
@@ -154,18 +154,18 @@
     "cues": [
       {
         "ref": "meaning",
-        "startMs": 74,
-        "endMs": 13795
+        "startMs": 102,
+        "endMs": 16268
       },
       {
         "ref": "feeling",
-        "startMs": 14602,
-        "endMs": 20514
+        "startMs": 17127,
+        "endMs": 24103
       },
       {
         "ref": "interaction",
-        "startMs": 21318,
-        "endMs": 26919
+        "startMs": 24970,
+        "endMs": 31657
       }
     ]
   }

@@ -76,23 +76,23 @@
     "cues": [
       {
         "ref": "line-1",
-        "startMs": 75,
-        "endMs": 767
+        "startMs": 99,
+        "endMs": 893
       },
       {
         "ref": "line-2",
-        "startMs": 1414,
-        "endMs": 3005
+        "startMs": 1596,
+        "endMs": 3503
       },
       {
         "ref": "line-3",
-        "startMs": 3660,
-        "endMs": 5047
+        "startMs": 4220,
+        "endMs": 5912
       },
       {
         "ref": "line-4",
-        "startMs": 5704,
-        "endMs": 7279
+        "startMs": 6629,
+        "endMs": 8470
       }
     ]
   },
@@ -101,18 +101,18 @@
     "cues": [
       {
         "ref": "meaning",
-        "startMs": 74,
-        "endMs": 11950
+        "startMs": 2,
+        "endMs": 14183
       },
       {
         "ref": "feeling",
-        "startMs": 12757,
-        "endMs": 20608
+        "startMs": 15032,
+        "endMs": 24280
       },
       {
         "ref": "interaction",
-        "startMs": 21425,
-        "endMs": 26798
+        "startMs": 25142,
+        "endMs": 31580
       }
     ]
   }
