@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>小诗屋 · 微信点读测试</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #fff8e8;
+      color: #203f38;
+      font-family: system-ui, sans-serif;
+      text-align: center;
+    }
+    main { max-width: 430px; margin: auto; padding: 32px 22px; }
+    header { font-weight: 600; letter-spacing: .12em; }
+    .pond {
+      margin: 26px auto 16px;
+      width: 150px;
+      font-size: 76px;
+      background: linear-gradient(transparent 68%, #bfe6db 68%);
+      border-radius: 50%;
+    }
+    h1, .verse { font-family: "Songti SC", SimSun, serif; }
+    h1 { margin: 0; font-size: 34px; }
+    .verse { font-size: 30px; line-height: 1.75; margin: 22px 0; }
+    button {
+      width: 100%;
+      padding: 16px;
+      background: #156354;
+      border: none;
+      border-radius: 32px;
+      color: white;
+      font-size: 21px;
+      font-weight: 600;
+    }
+    button:active { background: #104c41; }
+    p { line-height: 1.6; }
+    #status { min-height: 3.2em; }
+    footer { font-size: 14px; color: #50665e; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>小诗屋 · 微信点读测试</header>
+    <div class="pond" aria-hidden="true">🪿</div>
+    <h1>咏鹅</h1>
+    <p>唐 · 骆宾王</p>
+    <div class="verse">鹅，鹅，鹅，<br>曲项向天歌。</div>
+    <audio id="voice" src="./goose.wav" preload="none"></audio>
+    <button id="play" type="button">▶ 点一下，听古诗</button>
+    <p id="status" role="status">页面已打开，请点上面的按钮试音。</p>
+    <footer>如果听不到声音，请调高手机媒体音量再试。</footer>
+  </main>
+  <script>
+    const audio = document.getElementById('voice');
+    const button = document.getElementById('play');
+    const message = document.getElementById('status');
+    let startedAt;
+    let attempt = 0;
+    let timeout;
+
+    function resetPlayer(label, text) {
+      clearTimeout(timeout);
+      attempt++;
+      audio.pause();
+      button.textContent = label;
+      message.textContent = text;
+    }
+
+    function failed() {
+      resetPlayer('▶ 再试一次', '没读出来，再点一次。');
+    }
+
+    button.onclick = () => {
+      if (!audio.paused) {
+        resetPlayer('▶ 从头再听', '已停止');
+        return;
+      }
+      const current = ++attempt;
+      startedAt = performance.now();
+      button.textContent = '■ 停止';
+      message.textContent = '正在加载声音…';
+      timeout = setTimeout(failed, 15000);
+      if (audio.error) audio.load();
+      audio.currentTime = 0;
+      audio.play().catch(() => {
+        if (attempt === current) failed();
+      });
+    };
+    audio.onplaying = () => {
+      clearTimeout(timeout);
+      const seconds = ((performance.now() - startedAt) / 1000).toFixed(1);
+      message.textContent = '正在朗读 · 等待了 ' + seconds + ' 秒';
+    };
+    audio.onended = () => resetPlayer('▶ 再听一次', '读完了。你听到大白鹅唱歌了吗？');
+    audio.onerror = failed;
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) resetPlayer('▶ 从头再听', '点一下可以重新播放。');
+    });
+  </script>
+</body>
+</html>
