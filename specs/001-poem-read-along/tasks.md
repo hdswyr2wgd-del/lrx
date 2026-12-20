@@ -114,7 +114,7 @@ T002 完成基础访问记录且 T003 三步通过后开始。微信访问故障
 - [X] T042 [P] 按 specs/001-poem-read-along/quickstart.md 在候选版本按 release 模式运行 tests/README.md 中的全套测试，覆盖十首、三个屏宽、故障恢复和内容校验，在 specs/001-poem-read-along/regression.md 记录结果及未测场景。
 - [ ] T043 [P] 按 SC-003、SC-006、SC-007 将 docs/content/catalog.json 引用的十首成品与 T036 核准版本逐一比对，复听音频并核对读音、声线和零费用凭据。按 quickstart.md 网络与隐私专项核查公开提交、素材元数据、权限及请求；差异项退回重审，将结论写入 specs/001-poem-read-along/audit.md。
 - [ ] T044 对照 specs/001-poem-read-along/spec.md 逐项核对八项成功标准，有缺陷时按 quickstart.md 关联失败证据与修复提交，返回 T040–T041 复审变更，再执行 T042–T043 受影响测试。共用逻辑等变更按指南全量回归，重新取得受影响阶段确认。在 specs/001-poem-read-along/verification.md 标明需正式网址验证的项目。阻断问题清零后提交负责人确认测试与完成度。
-- [ ] T045 核查 specs/001-poem-read-along/delivery.md 对应的候选提交、公开仓库变更、原网址、上一可用提交及恢复方案。按 quickstart.md 登记 Android 可用设备及缺口，暂缺时记录负责人对延期补测的明确决定。记录负责人对本次上线版本的明确批准，版本变化须重审受影响项。
+- [X] T045 核查 specs/001-poem-read-along/delivery.md 对应的候选提交、公开仓库变更、原网址、上一可用提交及恢复方案。按 quickstart.md 登记 Android 可用设备及缺口，暂缺时记录负责人对延期补测的明确决定。记录负责人对本次上线版本的明确批准，版本变化须重审受影响项。
 - [ ] T046 批准后合入 main 并推送 docs/，按 specs/001-poem-read-along/quickstart.md 检查 Pages 发布来源、实际提交、原网址、首页和音频。异常时按已批准的恢复流程处理并复验。
 - [ ] T047 在妈妈的 iPhone 17 上用移动数据从微信进入，维护者电脑离线，逐首验证全部入口、快速切换、返回与独立使用；同机 Safari 复测，依 quickstart.md 至少用一台 Android 真机补测微信及 Chrome，获准延期时跟踪未测项直至复测。在 specs/001-poem-read-along/verification.md 记录 SC-001、SC-002、SC-005 结果和版本。
 - [ ] T048 按 specs/001-poem-read-along/quickstart.md 执行 SC-004，十首各选一句，首次和同页重复各十次，分别至少九次在 2 秒和 0.5 秒内出声。记录无声失败及断网、后台、锁屏、来电恢复结果至 specs/001-poem-read-along/verification.md。
