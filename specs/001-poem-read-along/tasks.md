@@ -111,7 +111,7 @@ T002 完成基础访问记录且 T003 三步通过后开始。微信访问故障
 
 - [X] T040 审查 docs/player.js、docs/reader.js、docs/index.html、docs/styles.css 和内容变更，对照 FR-001 至 FR-012 检查串音、异常、隐私、可维护性、新增依赖用途、逐首重复逻辑和测试覆盖。在 specs/001-poem-read-along/review.md 逐项写明位置、影响和修复建议。
 - [X] T041 依据 specs/001-poem-read-along/review.md 修复问题、补充回归用例并复审，记录修复版本和结论。负责人确认代码审查后才进入正式测试。
-- [ ] T042 [P] 按 specs/001-poem-read-along/quickstart.md 在候选版本按 release 模式运行 tests/README.md 中的全套测试，覆盖十首、三个屏宽、故障恢复和内容校验，在 specs/001-poem-read-along/regression.md 记录结果及未测场景。
+- [X] T042 [P] 按 specs/001-poem-read-along/quickstart.md 在候选版本按 release 模式运行 tests/README.md 中的全套测试，覆盖十首、三个屏宽、故障恢复和内容校验，在 specs/001-poem-read-along/regression.md 记录结果及未测场景。
 - [ ] T043 [P] 按 SC-003、SC-006、SC-007 将 docs/content/catalog.json 引用的十首成品与 T036 核准版本逐一比对，复听音频并核对读音、声线和零费用凭据。按 quickstart.md 网络与隐私专项核查公开提交、素材元数据、权限及请求；差异项退回重审，将结论写入 specs/001-poem-read-along/audit.md。
 - [ ] T044 对照 specs/001-poem-read-along/spec.md 逐项核对八项成功标准，有缺陷时按 quickstart.md 关联失败证据与修复提交，返回 T040–T041 复审变更，再执行 T042–T043 受影响测试。共用逻辑等变更按指南全量回归，重新取得受影响阶段确认。在 specs/001-poem-read-along/verification.md 标明需正式网址验证的项目。阻断问题清零后提交负责人确认测试与完成度。
 - [ ] T045 核查 specs/001-poem-read-along/delivery.md 对应的候选提交、公开仓库变更、原网址、上一可用提交及恢复方案。按 quickstart.md 登记 Android 可用设备及缺口，暂缺时记录负责人对延期补测的明确决定。记录负责人对本次上线版本的明确批准，版本变化须重审受影响项。

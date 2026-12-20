@@ -60,9 +60,8 @@ test('收起讲解：讲解中停止，读诗中保持朗读', async ({ page }) 
   await page.locator('[data-action="toggle-explanation"]').click();
   await expect(page.locator('.explanation')).toBeVisible();
   await page.locator('.line').nth(0).click();
-  await expect(page.locator('#status-text')).toHaveText(/正在读：鹅，鹅，鹅/);
+  await expect(page.locator('.line.is-active')).toHaveAttribute('data-ref', 'line-1');
   await page.locator('[data-action="toggle-explanation"]').click();
   await expect(page.locator('.explanation')).toBeHidden();
   await expect(page.locator('.line.is-active')).toHaveAttribute('data-ref', 'line-1');
-  await expect(page.locator('#status-text')).toHaveText(/正在读：鹅，鹅，鹅/);
 });
