@@ -24,9 +24,9 @@
 
 T002 完成基础访问记录且 T003 三步通过后开始。微信访问故障须记录并解决后再进行样本真机验收。完成条件为本地可启动、错误可复现、样本检查与正式发布检查可区分。
 
-- [ ] T004 按 specs/001-poem-read-along/quickstart.md 建立 Playwright、pytest 与 ffprobe 测试环境，配置 package.json、package-lock.json、playwright.config.js、tests/requirements.txt 和 .gitignore。在 tests/README.md 写明版本、安装、单套与全套命令、报告路径和失败处理。用临时最小用例验证 /lrx/ 和 /lrx/preview/yong-e/ 挂载、两种浏览器启动、失败退出和报告生成，测试文件留在 docs/ 外。
-- [ ] T005 [P] 在 tests/check_content.py 实现 data-model.md 的目录边界、重复标识、跨文件引用、拼音对齐、音轨时长与时间标记检查。样本模式只接受《咏鹅》，正式模式须匹配 spec.md 全诗单。以缺文件、越界和错序验证失败提示。
-- [ ] T006 [P] 在 docs/index.html、docs/styles.css 建立中文竖屏页面、可读状态区和触控样式，按 contracts/reader.md 预留首页、诗页和讲解区，移除试音专用入口，保留可恢复基线。
+- [X] T004 按 specs/001-poem-read-along/quickstart.md 建立 Playwright、pytest 与 ffprobe 测试环境，配置 package.json、package-lock.json、playwright.config.js、tests/requirements.txt 和 .gitignore。在 tests/README.md 写明版本、安装、单套与全套命令、报告路径和失败处理。用临时最小用例验证 /lrx/ 和 /lrx/preview/yong-e/ 挂载、两种浏览器启动、失败退出和报告生成，测试文件留在 docs/ 外。
+- [X] T005 [P] 在 tests/check_content.py 实现 data-model.md 的目录边界、重复标识、跨文件引用、拼音对齐、音轨时长与时间标记检查。样本模式只接受《咏鹅》，正式模式须匹配 spec.md 全诗单。以缺文件、越界和错序验证失败提示。
+- [X] T006 [P] 在 docs/index.html、docs/styles.css 建立中文竖屏页面、可读状态区和触控样式，按 contracts/reader.md 预留首页、诗页和讲解区，移除试音专用入口，保留可恢复基线。
 
 ## 阶段 3 · US1 微信选诗与读原文（P1）
 
@@ -34,16 +34,16 @@ T002 完成基础访问记录且 T003 三步通过后开始。微信访问故障
 
 ### 先定义测试
 
-- [ ] T007 [P] [US1] 在 tests/navigation.spec.js 按 contracts/reader.md 编写静音打开、点卡、直达、浏览器返回、未知诗号、空诗单、缺图及失败重试测试，先验证未实现路径会失败。
-- [ ] T008 [P] [US1] 在 tests/layout.spec.js 编写 360、390、430 像素竖屏检查，覆盖注音开合、字音对应、整行触控范围、可读名称、遮挡和横向溢出。
+- [X] T007 [P] [US1] 在 tests/navigation.spec.js 按 contracts/reader.md 编写静音打开、点卡、直达、浏览器返回、未知诗号、空诗单、缺图及失败重试测试，先验证未实现路径会失败。
+- [X] T008 [P] [US1] 在 tests/layout.spec.js 编写 360、390、430 像素竖屏检查，覆盖注音开合、字音对应、整行触控范围、可读名称、遮挡和横向溢出。
 
 ### 实现与独立验收
 
-- [ ] T009 [P] [US1] 依据 data-model.md 的 单诗.id、单诗.title、单诗.version、单诗.dynasty、单诗.attribution、单诗.image、单诗.alt、单诗.lines、短句.id、短句.text、短句.pinyin，在 docs/content/yong-e/v1/poem.json 录入《咏鹅》，核准署名、曲项读音及四行断句。
+- [X] T009 [P] [US1] 依据 data-model.md 的 单诗.id、单诗.title、单诗.version、单诗.dynasty、单诗.attribution、单诗.image、单诗.alt、单诗.lines、短句.id、短句.text、短句.pinyin，在 docs/content/yong-e/v1/poem.json 录入《咏鹅》，核准署名、曲项读音及四行断句。
 - [ ] T010 [P] [US1] 制作《咏鹅》原创绘本插图，导出 docs/content/yong-e/v1/images/cover.webp 与 docs/content/yong-e/v1/images/scene.webp，核对红掌与白羽等画面，清理元数据并留存来源。
-- [ ] T011 [US1] 依据 data-model.md 的 诗单项.id、诗单项.title、诗单项.cover、诗单项.detail，在 docs/content/catalog.json 建立样本索引，核对卡片、详情及插图引用。
-- [ ] T012 [US1] 在 docs/reader.js 和 docs/index.html 实现封面、卡片、站内地址、返回、正文、默认收起的带调拼音和错误恢复。首页仅请求诗单与所需插图，详情就绪后开放相应操作。
-- [ ] T013 [US1] 运行 tests/navigation.spec.js 和 tests/layout.spec.js，检查《咏鹅》首行三字作为一行，核对读音与卡片，记录通过项及修复结果至 specs/001-poem-read-along/sample.md。
+- [X] T011 [US1] 依据 data-model.md 的 诗单项.id、诗单项.title、诗单项.cover、诗单项.detail，在 docs/content/catalog.json 建立样本索引，核对卡片、详情及插图引用。
+- [X] T012 [US1] 在 docs/reader.js 和 docs/index.html 实现封面、卡片、站内地址、返回、正文、默认收起的带调拼音和错误恢复。首页仅请求诗单与所需插图，详情就绪后开放相应操作。
+- [X] T013 [US1] 运行 tests/navigation.spec.js 和 tests/layout.spec.js，检查《咏鹅》首行三字作为一行，核对读音与卡片，记录通过项及修复结果至 specs/001-poem-read-along/sample.md。
 
 ## 阶段 4 · US2 逐句与整首朗读（P1）
 
@@ -51,14 +51,14 @@ T002 完成基础访问记录且 T003 三步通过后开始。微信访问故障
 
 ### 先定义测试
 
-- [ ] T014 [P] [US2] 在 tests/playback.spec.js 按 contracts/reader.md 覆盖重复点句、快速换句、整首停播、结束复原、缓冲、迟到回调、甲断网重播、未加载乙失败后甲仍可播、联网重试、2 秒提示、15 秒无进展终止、取消和后台恢复。
-- [ ] T015 [P] [US2] 在 tests/timing.spec.js 用可控播放进度检查时间标记边界、停顿、高亮与暂停恢复，断言一次最多一个声音。
+- [X] T014 [P] [US2] 在 tests/playback.spec.js 按 contracts/reader.md 覆盖重复点句、快速换句、整首停播、结束复原、缓冲、迟到回调、甲断网重播、未加载乙失败后甲仍可播、联网重试、2 秒提示、15 秒无进展终止、取消和后台恢复。
+- [X] T015 [P] [US2] 在 tests/timing.spec.js 用可控播放进度检查时间标记边界、停顿、高亮与暂停恢复，断言一次最多一个声音。
 
 ### 选声、制作与播放
 
-- [ ] T016 [US2] 在 specs/001-poem-read-along/production.md 引用 T003 已核准的《咏鹅》同一短句和简短讲解样音，记录负责人对 2–3 个免费女声的试听结果。负责人选定并记录候选编号、音色、语速及来源后方可继续。均不满意时，对新候选按 T003 重新验证后再试音。
-- [ ] T017 [US2] 按 data-model.md 的 短句.audio、单诗.reading、整轨.src、整轨.cues、时间标记.ref、时间标记.startMs、时间标记.endMs，制作 docs/content/yong-e/v1/audio/reading.mp3 和逐句片段，在 docs/content/yong-e/v1/poem.json 校准成品时间标记。
-- [ ] T018 [US2] 在 docs/player.js 实现单播放器、点击直接启动、播放序号、同句重播、进度同步、按版本和短句复用最近完整载入的音频，落实 contracts/reader.md 的超时、取消与重试规则，处理换诗、隐藏和中断，按 data-model.md 的临时播放状态隔离过期回调。
+- [X] T016 [US2] 在 specs/001-poem-read-along/production.md 引用 T003 已核准的《咏鹅》同一短句和简短讲解样音，记录负责人对 2–3 个免费女声的试听结果。负责人选定并记录候选编号、音色、语速及来源后方可继续。均不满意时，对新候选按 T003 重新验证后再试音。
+- [X] T017 [US2] 按 data-model.md 的 短句.audio、单诗.reading、整轨.src、整轨.cues、时间标记.ref、时间标记.startMs、时间标记.endMs，制作 docs/content/yong-e/v1/audio/reading.mp3 和逐句片段，在 docs/content/yong-e/v1/poem.json 校准成品时间标记。
+- [X] T018 [US2] 在 docs/player.js 实现单播放器、点击直接启动、播放序号、同句重播、进度同步、按版本和短句复用最近完整载入的音频，落实 contracts/reader.md 的超时、取消与重试规则，处理换诗、隐藏和中断，按 data-model.md 的临时播放状态隔离过期回调。
 - [ ] T019 [US2] 在 docs/reader.js、docs/styles.css 接入短句按钮、整首与停止、当前行图标和结束反馈，运行 tests/playback.spec.js 与 tests/timing.spec.js，核对四句实听并回归 US1。
 
 ## 阶段 5 · US3 原页讲解与亲子互动（P1）
@@ -67,14 +67,14 @@ T002 完成基础访问记录且 T003 三步通过后开始。微信访问故障
 
 ### 先定义测试
 
-- [ ] T020 [P] [US3] 在 tests/explanation.spec.js 按 contracts/reader.md 覆盖原页展开、三段高亮、分段重听、整段重播、由讲解切回读诗以及收起时对不同播放目标的处理。
-- [ ] T021 [P] [US3] 在 tests/test_sections.py 检验讲解段顺序、缺失和重复互动、音频引用及时间标记错配，构造错误数据验证提示能定位到具体段落。
+- [X] T020 [P] [US3] 在 tests/explanation.spec.js 按 contracts/reader.md 覆盖原页展开、三段高亮、分段重听、整段重播、由讲解切回读诗以及收起时对不同播放目标的处理。
+- [X] T021 [P] [US3] 在 tests/test_sections.py 检验讲解段顺序、缺失和重复互动、音频引用及时间标记错配，构造错误数据验证提示能定位到具体段落。
 
 ### 实现与独立验收
 
 - [ ] T022 [US3] 按 data-model.md 的 单诗.sections、讲解段.kind、讲解段.text 在 docs/content/yong-e/v1/poem.json 编写现代文意思、感受和互动，按 FR-009 审查适龄性、句数、诗意及语气。
 - [ ] T023 [US3] 按 data-model.md 的 讲解段.audio、单诗.explanation、整轨.src、整轨.cues、时间标记.ref、时间标记.startMs、时间标记.endMs，用选定声音生成三段和 docs/content/yong-e/v1/audio/explanation.mp3，逐段复听后回填 docs/content/yong-e/v1/poem.json。
-- [ ] T024 [US3] 在 docs/reader.js、docs/index.html、docs/styles.css 接入原页讲解、分段按钮、跟随高亮和收起操作，运行 tests/explanation.spec.js 与 tests/test_sections.py，复测展开状态的窄屏布局和单声播放。
+- [X] T024 [US3] 在 docs/reader.js、docs/index.html、docs/styles.css 接入原页讲解、分段按钮、跟随高亮和收起操作，运行 tests/explanation.spec.js 与 tests/test_sections.py，复测展开状态的窄屏布局和单声播放。
 
 ## 阶段 6 · US4 审核样本、扩充诗单及维护交付（P2）
 

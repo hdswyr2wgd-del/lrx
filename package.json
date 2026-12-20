@@ -1,0 +1,15 @@
+{
+  "name": "xiao-shi-wu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "小诗屋儿童古诗点读网页的自动化测试工具",
+  "scripts": {
+    "test": "playwright test",
+    "test:sample": "playwright test",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@ffprobe-installer/win32-x64": "5.1.0",
+    "playwright": "1.66.1"
+  }
+}

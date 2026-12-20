@@ -1,0 +1,119 @@
+{
+  "id": "yong-e",
+  "title": "咏鹅",
+  "version": "1",
+  "dynasty": "唐",
+  "attribution": "骆宾王",
+  "image": "images/scene.webp",
+  "alt": "绘本插图：一只大白鹅在清亮的池水里弯着脖子朝天空唱歌，白羽浮在碧波上，红红的脚掌轻轻划水。",
+  "lines": [
+    {
+      "id": "line-1",
+      "text": "鹅，鹅，鹅，",
+      "pinyin": [
+        "é",
+        "é",
+        "é"
+      ],
+      "audio": "audio/line-1.mp3"
+    },
+    {
+      "id": "line-2",
+      "text": "曲项向天歌。",
+      "pinyin": [
+        "qū",
+        "xiàng",
+        "xiàng",
+        "tiān",
+        "gē"
+      ],
+      "audio": "audio/line-2.mp3"
+    },
+    {
+      "id": "line-3",
+      "text": "白毛浮绿水，",
+      "pinyin": [
+        "bái",
+        "máo",
+        "fú",
+        "lǜ",
+        "shuǐ"
+      ],
+      "audio": "audio/line-3.mp3"
+    },
+    {
+      "id": "line-4",
+      "text": "红掌拨清波。",
+      "pinyin": [
+        "hóng",
+        "zhǎng",
+        "bō",
+        "qīng",
+        "bō"
+      ],
+      "audio": "audio/line-4.mp3"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "meaning",
+      "text": "大白鹅，弯着长长的脖子，朝着天空唱歌。它白白的羽毛浮在绿绿的水面上，红红的脚掌轻轻划动，拨开了清清的水波。",
+      "audio": "audio/meaning.mp3"
+    },
+    {
+      "kind": "feeling",
+      "text": "诗人看着大白鹅快活地游来游去，心里很喜欢它，也觉得水边又安静又美好。",
+      "audio": "audio/feeling.mp3"
+    },
+    {
+      "kind": "interaction",
+      "text": "你见过大白鹅吗？我们一起弯弯手臂，学它朝天唱歌吧。",
+      "audio": "audio/interaction.mp3"
+    }
+  ],
+  "reading": {
+    "src": "audio/reading.mp3",
+    "cues": [
+      {
+        "ref": "line-1",
+        "startMs": 75,
+        "endMs": 767
+      },
+      {
+        "ref": "line-2",
+        "startMs": 1414,
+        "endMs": 3005
+      },
+      {
+        "ref": "line-3",
+        "startMs": 3660,
+        "endMs": 5047
+      },
+      {
+        "ref": "line-4",
+        "startMs": 5704,
+        "endMs": 7279
+      }
+    ]
+  },
+  "explanation": {
+    "src": "audio/explanation.mp3",
+    "cues": [
+      {
+        "ref": "meaning",
+        "startMs": 74,
+        "endMs": 11950
+      },
+      {
+        "ref": "feeling",
+        "startMs": 12757,
+        "endMs": 20608
+      },
+      {
+        "ref": "interaction",
+        "startMs": 21425,
+        "endMs": 26798
+      }
+    ]
+  }
+}

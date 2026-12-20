@@ -1,0 +1,10 @@
+{
+  "poems": [
+    {
+      "id": "yong-e",
+      "title": "咏鹅",
+      "cover": "yong-e/v1/images/cover.webp",
+      "detail": "yong-e/v1/poem.json"
+    }
+  ]
+}

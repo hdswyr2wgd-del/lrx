@@ -1,5 +1,6 @@
 # 本地环境与依赖
 .venv/
+.venv-*/
 venv/
 __pycache__/
 *.py[cod]
@@ -16,6 +17,7 @@ build/
 coverage/
 test-results/
 playwright-report/
+.cache/
 
 # 编辑器和系统文件
 .DS_Store
