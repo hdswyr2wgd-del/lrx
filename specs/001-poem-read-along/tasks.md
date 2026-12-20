@@ -91,19 +91,19 @@ T002 完成基础访问记录且 T003 三步通过后开始。微信访问故障
 每首独立交付正文、带调拼音、原创画两种尺寸、三段讲解、逐句与分段音频、两条整轨和校准标记。
 资源置于该诗 v1 目录内的 images/ 和 audio/。按 data-model.md 的每首审核凭据执行文本、注音、全音频、适龄性、互动、图像与隐私核查。各诗先独立留存审核角色、版本、日期、依据和结论，缺项或不合格退回重审。
 
-- [ ] T027 [P] [US4] 完成《静夜思》全套内容及资源，写入 docs/content/jing-ye-si/v1/poem.json，核对四行断句和思乡表达。
-- [ ] T028 [P] [US4] 完成《春晓》全套内容及资源，写入 docs/content/chun-xiao/v1/poem.json，核对鸟鸣、风雨与落花的讲解。
-- [ ] T029 [P] [US4] 完成《悯农（其二）》全套内容及资源，写入 docs/content/min-nong-2/v1/poem.json，核对篇次和爱惜粮食的温和表达。
-- [ ] T030 [P] [US4] 完成《画》全套内容及资源，写入 docs/content/hua/v1/poem.json，核对署名争议和画中景物。
-- [ ] T031 [P] [US4] 完成《小池》全套内容及资源，写入 docs/content/xiao-chi/v1/poem.json，核对树阴写法和露的读音。
-- [ ] T032 [P] [US4] 完成《村居》全套内容及资源，写入 docs/content/cun-ju/v1/poem.json，核对草长、散学、纸鸢及七言注音排版。
-- [ ] T033 [P] [US4] 完成《江南》全套内容及资源，写入 docs/content/jiang-nan/v1/poem.json，核对七行和东、西、南、北的分段高亮。
-- [ ] T034 [P] [US4] 完成《池上》全套内容及资源，写入 docs/content/chi-shang/v1/poem.json，核对浮萍痕迹的解释与画面。
-- [ ] T035 [P] [US4] 完成《所见》全套内容及资源，写入 docs/content/suo-jian/v1/poem.json，核对林樾读音和牧童由唱到静的转折。
-- [ ] T036 [US4] 引用 T025–T026 样本审核版本，汇总 T027–T035 的审核结果至 specs/001-poem-read-along/content-review.md，核实十首均有逐项通过记录，按核准顺序更新 docs/content/catalog.json，运行 tests/check_content.py 正式模式，验证全部资源和清单引用。
-- [ ] T037 [P] [US4] 在 specs/001-poem-read-along/maintenance.md 写明增诗、单段重制与相关整轨重审、更新索引、重新发布和恢复流程，在隔离副本演练加诗，确认仅改内容即可使用。
-- [ ] T038 [P] [US4] 在 specs/001-poem-read-along/family-guide.md 编写固定链接发送文案和一页家长用法，覆盖选诗、点读、讲解、音量和重试，并说明托管方访问日志。
-- [ ] T039 [US4] 按 specs/001-poem-read-along/quickstart.md 的 SC-008 清点交付材料，记录完整实现版本、自测和变更记录至 specs/001-poem-read-along/delivery.md，提交负责人确认实现阶段。
+- [X] T027 [P] [US4] 完成《静夜思》全套内容及资源，写入 docs/content/jing-ye-si/v1/poem.json，核对四行断句和思乡表达。
+- [X] T028 [P] [US4] 完成《春晓》全套内容及资源，写入 docs/content/chun-xiao/v1/poem.json，核对鸟鸣、风雨与落花的讲解。
+- [X] T029 [P] [US4] 完成《悯农（其二）》全套内容及资源，写入 docs/content/min-nong-2/v1/poem.json，核对篇次和爱惜粮食的温和表达。
+- [X] T030 [P] [US4] 完成《画》全套内容及资源，写入 docs/content/hua/v1/poem.json，核对署名争议和画中景物。
+- [X] T031 [P] [US4] 完成《小池》全套内容及资源，写入 docs/content/xiao-chi/v1/poem.json，核对树阴写法和露的读音。
+- [X] T032 [P] [US4] 完成《村居》全套内容及资源，写入 docs/content/cun-ju/v1/poem.json，核对草长、散学、纸鸢及七言注音排版。
+- [X] T033 [P] [US4] 完成《江南》全套内容及资源，写入 docs/content/jiang-nan/v1/poem.json，核对七行和东、西、南、北的分段高亮。
+- [X] T034 [P] [US4] 完成《池上》全套内容及资源，写入 docs/content/chi-shang/v1/poem.json，核对浮萍痕迹的解释与画面。
+- [X] T035 [P] [US4] 完成《所见》全套内容及资源，写入 docs/content/suo-jian/v1/poem.json，核对林樾读音和牧童由唱到静的转折。
+- [X] T036 [US4] 引用 T025–T026 样本审核版本，汇总 T027–T035 的审核结果至 specs/001-poem-read-along/content-review.md，核实十首均有逐项通过记录，按核准顺序更新 docs/content/catalog.json，运行 tests/check_content.py 正式模式，验证全部资源和清单引用。
+- [X] T037 [P] [US4] 在 specs/001-poem-read-along/maintenance.md 写明增诗、单段重制与相关整轨重审、更新索引、重新发布和恢复流程，在隔离副本演练加诗，确认仅改内容即可使用。
+- [X] T038 [P] [US4] 在 specs/001-poem-read-along/family-guide.md 编写固定链接发送文案和一页家长用法，覆盖选诗、点读、讲解、音量和重试，并说明托管方访问日志。
+- [X] T039 [US4] 按 specs/001-poem-read-along/quickstart.md 的 SC-008 清点交付材料，记录完整实现版本、自测和变更记录至 specs/001-poem-read-along/delivery.md，提交负责人确认实现阶段。
 
 ## 阶段 7 · 跨功能审查、测试及发布（P0）
 

@@ -1,0 +1,172 @@
+{
+  "id": "jiang-nan",
+  "title": "江南",
+  "version": "1",
+  "dynasty": "汉",
+  "attribution": "汉乐府",
+  "image": "images/scene.webp",
+  "alt": "绘本插图：江南水乡的莲叶田田，小鱼在莲叶间游来游去。",
+  "lines": [
+    {
+      "id": "line-1",
+      "text": "江南可采莲，",
+      "pinyin": [
+        "jiāng",
+        "nán",
+        "kě",
+        "cǎi",
+        "lián"
+      ],
+      "audio": "audio/line-1.mp3"
+    },
+    {
+      "id": "line-2",
+      "text": "莲叶何田田。",
+      "pinyin": [
+        "lián",
+        "yè",
+        "hé",
+        "tián",
+        "tián"
+      ],
+      "audio": "audio/line-2.mp3"
+    },
+    {
+      "id": "line-3",
+      "text": "鱼戏莲叶间。",
+      "pinyin": [
+        "yú",
+        "xì",
+        "lián",
+        "yè",
+        "jiān"
+      ],
+      "audio": "audio/line-3.mp3"
+    },
+    {
+      "id": "line-4",
+      "text": "鱼戏莲叶东，",
+      "pinyin": [
+        "yú",
+        "xì",
+        "lián",
+        "yè",
+        "dōng"
+      ],
+      "audio": "audio/line-4.mp3"
+    },
+    {
+      "id": "line-5",
+      "text": "鱼戏莲叶西，",
+      "pinyin": [
+        "yú",
+        "xì",
+        "lián",
+        "yè",
+        "xī"
+      ],
+      "audio": "audio/line-5.mp3"
+    },
+    {
+      "id": "line-6",
+      "text": "鱼戏莲叶南，",
+      "pinyin": [
+        "yú",
+        "xì",
+        "lián",
+        "yè",
+        "nán"
+      ],
+      "audio": "audio/line-6.mp3"
+    },
+    {
+      "id": "line-7",
+      "text": "鱼戏莲叶北。",
+      "pinyin": [
+        "yú",
+        "xì",
+        "lián",
+        "yè",
+        "běi"
+      ],
+      "audio": "audio/line-7.mp3"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "meaning",
+      "text": "江南到了采莲的季节，莲叶长得又绿又密。小鱼在莲叶中间游来游去，一会儿在东边，一会儿在西边，一会儿在南边，一会儿在北边，玩得真快活。",
+      "audio": "audio/meaning.mp3"
+    },
+    {
+      "kind": "feeling",
+      "text": "江南的水乡真美，小鱼自由自在地游，让人心里也快乐起来。",
+      "audio": "audio/feeling.mp3"
+    },
+    {
+      "kind": "interaction",
+      "text": "用手指当小鱼，学一学小鱼在莲叶间游来游去的样子吧。",
+      "audio": "audio/interaction.mp3"
+    }
+  ],
+  "reading": {
+    "src": "audio/reading.mp3",
+    "cues": [
+      {
+        "ref": "line-1",
+        "startMs": 73,
+        "endMs": 1628
+      },
+      {
+        "ref": "line-2",
+        "startMs": 2275,
+        "endMs": 3835
+      },
+      {
+        "ref": "line-3",
+        "startMs": 4487,
+        "endMs": 5964
+      },
+      {
+        "ref": "line-4",
+        "startMs": 6616,
+        "endMs": 8008
+      },
+      {
+        "ref": "line-5",
+        "startMs": 8651,
+        "endMs": 10095
+      },
+      {
+        "ref": "line-6",
+        "startMs": 10746,
+        "endMs": 12141
+      },
+      {
+        "ref": "line-7",
+        "startMs": 12783,
+        "endMs": 14183
+      }
+    ]
+  },
+  "explanation": {
+    "src": "audio/explanation.mp3",
+    "cues": [
+      {
+        "ref": "meaning",
+        "startMs": 74,
+        "endMs": 13795
+      },
+      {
+        "ref": "feeling",
+        "startMs": 14602,
+        "endMs": 20514
+      },
+      {
+        "ref": "interaction",
+        "startMs": 21318,
+        "endMs": 26919
+      }
+    ]
+  }
+}

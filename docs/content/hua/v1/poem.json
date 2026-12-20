@@ -1,0 +1,121 @@
+{
+  "id": "hua",
+  "title": "画",
+  "version": "1",
+  "dynasty": "",
+  "attribution": "作者不详",
+  "image": "images/scene.webp",
+  "alt": "绘本插图：一幅画里画着青山、流水和停在枝头的小鸟。",
+  "lines": [
+    {
+      "id": "line-1",
+      "text": "远看山有色，",
+      "pinyin": [
+        "yuǎn",
+        "kàn",
+        "shān",
+        "yǒu",
+        "sè"
+      ],
+      "audio": "audio/line-1.mp3"
+    },
+    {
+      "id": "line-2",
+      "text": "近听水无声。",
+      "pinyin": [
+        "jìn",
+        "tīng",
+        "shuǐ",
+        "wú",
+        "shēng"
+      ],
+      "audio": "audio/line-2.mp3"
+    },
+    {
+      "id": "line-3",
+      "text": "春去花还在，",
+      "pinyin": [
+        "chūn",
+        "qù",
+        "huā",
+        "hái",
+        "zài"
+      ],
+      "audio": "audio/line-3.mp3"
+    },
+    {
+      "id": "line-4",
+      "text": "人来鸟不惊。",
+      "pinyin": [
+        "rén",
+        "lái",
+        "niǎo",
+        "bù",
+        "jīng"
+      ],
+      "audio": "audio/line-4.mp3"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "meaning",
+      "text": "远远看，山上有青绿的颜色；走近听，却听不见流水的声音。春天过去了，花儿还是开着；人走过来，小鸟也不飞走。",
+      "audio": "audio/meaning.mp3"
+    },
+    {
+      "kind": "feeling",
+      "text": "这是一幅画里的风景，永远那样美，安安静静不会变。",
+      "audio": "audio/feeling.mp3"
+    },
+    {
+      "kind": "interaction",
+      "text": "找一幅家里的画，看看画里有山、有水、有小鸟吗？",
+      "audio": "audio/interaction.mp3"
+    }
+  ],
+  "reading": {
+    "src": "audio/reading.mp3",
+    "cues": [
+      {
+        "ref": "line-1",
+        "startMs": 75,
+        "endMs": 1623
+      },
+      {
+        "ref": "line-2",
+        "startMs": 2272,
+        "endMs": 3798
+      },
+      {
+        "ref": "line-3",
+        "startMs": 4455,
+        "endMs": 6057
+      },
+      {
+        "ref": "line-4",
+        "startMs": 6715,
+        "endMs": 8049
+      }
+    ]
+  },
+  "explanation": {
+    "src": "audio/explanation.mp3",
+    "cues": [
+      {
+        "ref": "meaning",
+        "startMs": 75,
+        "endMs": 11585
+      },
+      {
+        "ref": "feeling",
+        "startMs": 12385,
+        "endMs": 17569
+      },
+      {
+        "ref": "interaction",
+        "startMs": 18369,
+        "endMs": 22982
+      }
+    ]
+  }
+}

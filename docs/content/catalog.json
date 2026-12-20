@@ -1,10 +1,14 @@
 {
   "poems": [
-    {
-      "id": "yong-e",
-      "title": "咏鹅",
-      "cover": "yong-e/v1/images/cover.webp",
-      "detail": "yong-e/v1/poem.json"
-    }
+    { "id": "yong-e", "title": "咏鹅", "cover": "yong-e/v1/images/cover.webp", "detail": "yong-e/v1/poem.json" },
+    { "id": "jing-ye-si", "title": "静夜思", "cover": "jing-ye-si/v1/images/cover.webp", "detail": "jing-ye-si/v1/poem.json" },
+    { "id": "chun-xiao", "title": "春晓", "cover": "chun-xiao/v1/images/cover.webp", "detail": "chun-xiao/v1/poem.json" },
+    { "id": "min-nong-2", "title": "悯农（其二）", "cover": "min-nong-2/v1/images/cover.webp", "detail": "min-nong-2/v1/poem.json" },
+    { "id": "hua", "title": "画", "cover": "hua/v1/images/cover.webp", "detail": "hua/v1/poem.json" },
+    { "id": "xiao-chi", "title": "小池", "cover": "xiao-chi/v1/images/cover.webp", "detail": "xiao-chi/v1/poem.json" },
+    { "id": "cun-ju", "title": "村居", "cover": "cun-ju/v1/images/cover.webp", "detail": "cun-ju/v1/poem.json" },
+    { "id": "jiang-nan", "title": "江南", "cover": "jiang-nan/v1/images/cover.webp", "detail": "jiang-nan/v1/poem.json" },
+    { "id": "chi-shang", "title": "池上", "cover": "chi-shang/v1/images/cover.webp", "detail": "chi-shang/v1/poem.json" },
+    { "id": "suo-jian", "title": "所见", "cover": "suo-jian/v1/images/cover.webp", "detail": "suo-jian/v1/poem.json" }
   ]
 }

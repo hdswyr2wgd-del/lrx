@@ -1,0 +1,121 @@
+{
+  "id": "suo-jian",
+  "title": "所见",
+  "version": "1",
+  "dynasty": "清",
+  "attribution": "袁枚",
+  "image": "images/scene.webp",
+  "alt": "绘本插图：一个牧童骑在黄牛背上唱歌，忽然安静下来想捉树上的知了。",
+  "lines": [
+    {
+      "id": "line-1",
+      "text": "牧童骑黄牛，",
+      "pinyin": [
+        "mù",
+        "tóng",
+        "qí",
+        "huáng",
+        "niú"
+      ],
+      "audio": "audio/line-1.mp3"
+    },
+    {
+      "id": "line-2",
+      "text": "歌声振林樾。",
+      "pinyin": [
+        "gē",
+        "shēng",
+        "zhèn",
+        "lín",
+        "yuè"
+      ],
+      "audio": "audio/line-2.mp3"
+    },
+    {
+      "id": "line-3",
+      "text": "意欲捕鸣蝉，",
+      "pinyin": [
+        "yì",
+        "yù",
+        "bǔ",
+        "míng",
+        "chán"
+      ],
+      "audio": "audio/line-3.mp3"
+    },
+    {
+      "id": "line-4",
+      "text": "忽然闭口立。",
+      "pinyin": [
+        "hū",
+        "rán",
+        "bì",
+        "kǒu",
+        "lì"
+      ],
+      "audio": "audio/line-4.mp3"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "meaning",
+      "text": "一个牧童骑在黄牛背上，歌声在树林里回荡。他忽然想要去捉树上叫着的知了，马上闭上嘴巴，安安静静地站在那儿。",
+      "audio": "audio/meaning.mp3"
+    },
+    {
+      "kind": "feeling",
+      "text": "牧童从大声唱歌到一下安静下来，天真又专注，特别可爱。",
+      "audio": "audio/feeling.mp3"
+    },
+    {
+      "kind": "interaction",
+      "text": "学一学牧童，先大声唱歌，再一下子闭上嘴巴不发出声音。",
+      "audio": "audio/interaction.mp3"
+    }
+  ],
+  "reading": {
+    "src": "audio/reading.mp3",
+    "cues": [
+      {
+        "ref": "line-1",
+        "startMs": 78,
+        "endMs": 1644
+      },
+      {
+        "ref": "line-2",
+        "startMs": 2294,
+        "endMs": 3727
+      },
+      {
+        "ref": "line-3",
+        "startMs": 4369,
+        "endMs": 5807
+      },
+      {
+        "ref": "line-4",
+        "startMs": 6460,
+        "endMs": 7854
+      }
+    ]
+  },
+  "explanation": {
+    "src": "audio/explanation.mp3",
+    "cues": [
+      {
+        "ref": "meaning",
+        "startMs": 75,
+        "endMs": 11993
+      },
+      {
+        "ref": "feeling",
+        "startMs": 12796,
+        "endMs": 18877
+      },
+      {
+        "ref": "interaction",
+        "startMs": 19680,
+        "endMs": 25652
+      }
+    ]
+  }
+}

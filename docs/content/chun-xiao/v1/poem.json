@@ -1,0 +1,121 @@
+{
+  "id": "chun-xiao",
+  "title": "春晓",
+  "version": "1",
+  "dynasty": "唐",
+  "attribution": "孟浩然",
+  "image": "images/scene.webp",
+  "alt": "绘本插图：春天早晨，小鸟在枝头唱歌，几片花瓣被风吹落。",
+  "lines": [
+    {
+      "id": "line-1",
+      "text": "春眠不觉晓，",
+      "pinyin": [
+        "chūn",
+        "mián",
+        "bù",
+        "jué",
+        "xiǎo"
+      ],
+      "audio": "audio/line-1.mp3"
+    },
+    {
+      "id": "line-2",
+      "text": "处处闻啼鸟。",
+      "pinyin": [
+        "chù",
+        "chù",
+        "wén",
+        "tí",
+        "niǎo"
+      ],
+      "audio": "audio/line-2.mp3"
+    },
+    {
+      "id": "line-3",
+      "text": "夜来风雨声，",
+      "pinyin": [
+        "yè",
+        "lái",
+        "fēng",
+        "yǔ",
+        "shēng"
+      ],
+      "audio": "audio/line-3.mp3"
+    },
+    {
+      "id": "line-4",
+      "text": "花落知多少。",
+      "pinyin": [
+        "huā",
+        "luò",
+        "zhī",
+        "duō",
+        "shǎo"
+      ],
+      "audio": "audio/line-4.mp3"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "meaning",
+      "text": "春天睡觉睡得真香，天亮了还不知道。一醒来，到处都能听见小鸟在叫。想起夜里又刮风又下雨，不知道花儿落了多少。",
+      "audio": "audio/meaning.mp3"
+    },
+    {
+      "kind": "feeling",
+      "text": "诗人很喜欢春天，又有点舍不得花儿被风雨吹落。",
+      "audio": "audio/feeling.mp3"
+    },
+    {
+      "kind": "interaction",
+      "text": "早上起来听听窗外，有没有小鸟在唱歌呀？",
+      "audio": "audio/interaction.mp3"
+    }
+  ],
+  "reading": {
+    "src": "audio/reading.mp3",
+    "cues": [
+      {
+        "ref": "line-1",
+        "startMs": 76,
+        "endMs": 1571
+      },
+      {
+        "ref": "line-2",
+        "startMs": 2217,
+        "endMs": 3678
+      },
+      {
+        "ref": "line-3",
+        "startMs": 4335,
+        "endMs": 5735
+      },
+      {
+        "ref": "line-4",
+        "startMs": 6372,
+        "endMs": 7838
+      }
+    ]
+  },
+  "explanation": {
+    "src": "audio/explanation.mp3",
+    "cues": [
+      {
+        "ref": "meaning",
+        "startMs": 75,
+        "endMs": 11798
+      },
+      {
+        "ref": "feeling",
+        "startMs": 12610,
+        "endMs": 17667
+      },
+      {
+        "ref": "interaction",
+        "startMs": 18477,
+        "endMs": 22674
+      }
+    ]
+  }
+}

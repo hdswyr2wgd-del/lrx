@@ -1,0 +1,129 @@
+{
+  "id": "xiao-chi",
+  "title": "小池",
+  "version": "1",
+  "dynasty": "宋",
+  "attribution": "杨万里",
+  "image": "images/scene.webp",
+  "alt": "绘本插图：小小的池塘里，嫩荷叶刚露出尖角，蜻蜓停在上头。",
+  "lines": [
+    {
+      "id": "line-1",
+      "text": "泉眼无声惜细流，",
+      "pinyin": [
+        "quán",
+        "yǎn",
+        "wú",
+        "shēng",
+        "xī",
+        "xì",
+        "liú"
+      ],
+      "audio": "audio/line-1.mp3"
+    },
+    {
+      "id": "line-2",
+      "text": "树阴照水爱晴柔。",
+      "pinyin": [
+        "shù",
+        "yīn",
+        "zhào",
+        "shuǐ",
+        "ài",
+        "qíng",
+        "róu"
+      ],
+      "audio": "audio/line-2.mp3"
+    },
+    {
+      "id": "line-3",
+      "text": "小荷才露尖尖角，",
+      "pinyin": [
+        "xiǎo",
+        "hé",
+        "cái",
+        "lù",
+        "jiān",
+        "jiān",
+        "jiǎo"
+      ],
+      "audio": "audio/line-3.mp3"
+    },
+    {
+      "id": "line-4",
+      "text": "早有蜻蜓立上头。",
+      "pinyin": [
+        "zǎo",
+        "yǒu",
+        "qīng",
+        "tíng",
+        "lì",
+        "shàng",
+        "tóu"
+      ],
+      "audio": "audio/line-4.mp3"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "meaning",
+      "text": "泉眼安安静静地流着细细的水，好像舍不得多流一点。树的影子映在水里，喜欢这晴天的温柔。嫩嫩的荷叶刚刚露出尖尖的小角，早就有蜻蜓停在上头。",
+      "audio": "audio/meaning.mp3"
+    },
+    {
+      "kind": "feeling",
+      "text": "诗人觉得初夏的小池塘又安静又有生气，非常可爱。",
+      "audio": "audio/feeling.mp3"
+    },
+    {
+      "kind": "interaction",
+      "text": "路过小水塘时，找找荷叶和停在上面休息的小蜻蜓吧。",
+      "audio": "audio/interaction.mp3"
+    }
+  ],
+  "reading": {
+    "src": "audio/reading.mp3",
+    "cues": [
+      {
+        "ref": "line-1",
+        "startMs": 75,
+        "endMs": 2025
+      },
+      {
+        "ref": "line-2",
+        "startMs": 2666,
+        "endMs": 4624
+      },
+      {
+        "ref": "line-3",
+        "startMs": 5265,
+        "endMs": 7246
+      },
+      {
+        "ref": "line-4",
+        "startMs": 7889,
+        "endMs": 9818
+      }
+    ]
+  },
+  "explanation": {
+    "src": "audio/explanation.mp3",
+    "cues": [
+      {
+        "ref": "meaning",
+        "startMs": 74,
+        "endMs": 14319
+      },
+      {
+        "ref": "feeling",
+        "startMs": 15125,
+        "endMs": 20460
+      },
+      {
+        "ref": "interaction",
+        "startMs": 21270,
+        "endMs": 26962
+      }
+    ]
+  }
+}

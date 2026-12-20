@@ -1,0 +1,121 @@
+{
+  "id": "jing-ye-si",
+  "title": "静夜思",
+  "version": "1",
+  "dynasty": "唐",
+  "attribution": "李白",
+  "image": "images/scene.webp",
+  "alt": "绘本插图：明亮的月光照进房间，诗人抬头望着月亮，想念远方的家乡。",
+  "lines": [
+    {
+      "id": "line-1",
+      "text": "床前明月光，",
+      "pinyin": [
+        "chuáng",
+        "qián",
+        "míng",
+        "yuè",
+        "guāng"
+      ],
+      "audio": "audio/line-1.mp3"
+    },
+    {
+      "id": "line-2",
+      "text": "疑是地上霜。",
+      "pinyin": [
+        "yí",
+        "shì",
+        "dì",
+        "shàng",
+        "shuāng"
+      ],
+      "audio": "audio/line-2.mp3"
+    },
+    {
+      "id": "line-3",
+      "text": "举头望明月，",
+      "pinyin": [
+        "jǔ",
+        "tóu",
+        "wàng",
+        "míng",
+        "yuè"
+      ],
+      "audio": "audio/line-3.mp3"
+    },
+    {
+      "id": "line-4",
+      "text": "低头思故乡。",
+      "pinyin": [
+        "dī",
+        "tóu",
+        "sī",
+        "gù",
+        "xiāng"
+      ],
+      "audio": "audio/line-4.mp3"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "meaning",
+      "text": "晚上，床前洒满了明亮的月光，看上去就像地上结了一层白白的霜。我抬起头望着圆圆的月亮，低下头又想起了远方的家乡。",
+      "audio": "audio/meaning.mp3"
+    },
+    {
+      "kind": "feeling",
+      "text": "诗人一个人在外地，看到月光就特别想家，心里又安静又有点想念。",
+      "audio": "audio/feeling.mp3"
+    },
+    {
+      "kind": "interaction",
+      "text": "晚上看看窗外的月亮，和宝宝说说月亮像什么吧。",
+      "audio": "audio/interaction.mp3"
+    }
+  ],
+  "reading": {
+    "src": "audio/reading.mp3",
+    "cues": [
+      {
+        "ref": "line-1",
+        "startMs": 73,
+        "endMs": 1557
+      },
+      {
+        "ref": "line-2",
+        "startMs": 2223,
+        "endMs": 3682
+      },
+      {
+        "ref": "line-3",
+        "startMs": 4327,
+        "endMs": 5706
+      },
+      {
+        "ref": "line-4",
+        "startMs": 6355,
+        "endMs": 7707
+      }
+    ]
+  },
+  "explanation": {
+    "src": "audio/explanation.mp3",
+    "cues": [
+      {
+        "ref": "meaning",
+        "startMs": 78,
+        "endMs": 12200
+      },
+      {
+        "ref": "feeling",
+        "startMs": 13007,
+        "endMs": 19995
+      },
+      {
+        "ref": "interaction",
+        "startMs": 20800,
+        "endMs": 25763
+      }
+    ]
+  }
+}

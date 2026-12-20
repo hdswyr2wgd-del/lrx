@@ -1,0 +1,121 @@
+{
+  "id": "min-nong-2",
+  "title": "悯农（其二）",
+  "version": "1",
+  "dynasty": "唐",
+  "attribution": "李绅",
+  "image": "images/scene.webp",
+  "alt": "绘本插图：农民在正午的太阳下锄草，汗水滴进泥土里。",
+  "lines": [
+    {
+      "id": "line-1",
+      "text": "锄禾日当午，",
+      "pinyin": [
+        "chú",
+        "hé",
+        "rì",
+        "dāng",
+        "wǔ"
+      ],
+      "audio": "audio/line-1.mp3"
+    },
+    {
+      "id": "line-2",
+      "text": "汗滴禾下土。",
+      "pinyin": [
+        "hàn",
+        "dī",
+        "hé",
+        "xià",
+        "tǔ"
+      ],
+      "audio": "audio/line-2.mp3"
+    },
+    {
+      "id": "line-3",
+      "text": "谁知盘中餐，",
+      "pinyin": [
+        "shuí",
+        "zhī",
+        "pán",
+        "zhōng",
+        "cān"
+      ],
+      "audio": "audio/line-3.mp3"
+    },
+    {
+      "id": "line-4",
+      "text": "粒粒皆辛苦。",
+      "pinyin": [
+        "lì",
+        "lì",
+        "jiē",
+        "xīn",
+        "kǔ"
+      ],
+      "audio": "audio/line-4.mp3"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "meaning",
+      "text": "农民在太阳最大的正午还在地里锄草，汗水一滴一滴落在禾苗下面的泥土里。我们碗里的每一粒米饭，都是他们辛苦种出来的。",
+      "audio": "audio/meaning.mp3"
+    },
+    {
+      "kind": "feeling",
+      "text": "粮食来得不容易，我们要爱惜每一粒饭，也谢谢辛苦种地的人。",
+      "audio": "audio/feeling.mp3"
+    },
+    {
+      "kind": "interaction",
+      "text": "吃饭的时候，记得把碗里的米粒吃干净，好不好？",
+      "audio": "audio/interaction.mp3"
+    }
+  ],
+  "reading": {
+    "src": "audio/reading.mp3",
+    "cues": [
+      {
+        "ref": "line-1",
+        "startMs": 75,
+        "endMs": 1512
+      },
+      {
+        "ref": "line-2",
+        "startMs": 2152,
+        "endMs": 3694
+      },
+      {
+        "ref": "line-3",
+        "startMs": 4337,
+        "endMs": 5905
+      },
+      {
+        "ref": "line-4",
+        "startMs": 6552,
+        "endMs": 8043
+      }
+    ]
+  },
+  "explanation": {
+    "src": "audio/explanation.mp3",
+    "cues": [
+      {
+        "ref": "meaning",
+        "startMs": 78,
+        "endMs": 12306
+      },
+      {
+        "ref": "feeling",
+        "startMs": 13110,
+        "endMs": 19171
+      },
+      {
+        "ref": "interaction",
+        "startMs": 19968,
+        "endMs": 24547
+      }
+    ]
+  }
+}

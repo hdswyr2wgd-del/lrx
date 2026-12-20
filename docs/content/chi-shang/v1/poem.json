@@ -1,0 +1,121 @@
+{
+  "id": "chi-shang",
+  "title": "池上",
+  "version": "1",
+  "dynasty": "唐",
+  "attribution": "白居易",
+  "image": "images/scene.webp",
+  "alt": "绘本插图：一个小孩撑着船，偷偷采了白莲花，浮萍留下一条水路。",
+  "lines": [
+    {
+      "id": "line-1",
+      "text": "小娃撑小艇，",
+      "pinyin": [
+        "xiǎo",
+        "wá",
+        "chēng",
+        "xiǎo",
+        "tǐng"
+      ],
+      "audio": "audio/line-1.mp3"
+    },
+    {
+      "id": "line-2",
+      "text": "偷采白莲回。",
+      "pinyin": [
+        "tōu",
+        "cǎi",
+        "bái",
+        "lián",
+        "huí"
+      ],
+      "audio": "audio/line-2.mp3"
+    },
+    {
+      "id": "line-3",
+      "text": "不解藏踪迹，",
+      "pinyin": [
+        "bù",
+        "jiě",
+        "cáng",
+        "zōng",
+        "jì"
+      ],
+      "audio": "audio/line-3.mp3"
+    },
+    {
+      "id": "line-4",
+      "text": "浮萍一道开。",
+      "pinyin": [
+        "fú",
+        "píng",
+        "yī",
+        "dào",
+        "kāi"
+      ],
+      "audio": "audio/line-4.mp3"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "meaning",
+      "text": "一个小孩撑着一条小船，偷偷去采了白莲花回来。他还不会藏自己的行踪，小船划开的水面浮萍，留下了一条长长的水路。",
+      "audio": "audio/meaning.mp3"
+    },
+    {
+      "kind": "feeling",
+      "text": "诗人觉得这个小孩天真又可爱，一举一动都藏不住。",
+      "audio": "audio/feeling.mp3"
+    },
+    {
+      "kind": "interaction",
+      "text": "和宝宝说说，小船划过水面会留下什么样的痕迹呀？",
+      "audio": "audio/interaction.mp3"
+    }
+  ],
+  "reading": {
+    "src": "audio/reading.mp3",
+    "cues": [
+      {
+        "ref": "line-1",
+        "startMs": 81,
+        "endMs": 1582
+      },
+      {
+        "ref": "line-2",
+        "startMs": 2228,
+        "endMs": 3701
+      },
+      {
+        "ref": "line-3",
+        "startMs": 4344,
+        "endMs": 5721
+      },
+      {
+        "ref": "line-4",
+        "startMs": 6377,
+        "endMs": 7815
+      }
+    ]
+  },
+  "explanation": {
+    "src": "audio/explanation.mp3",
+    "cues": [
+      {
+        "ref": "meaning",
+        "startMs": 73,
+        "endMs": 12060
+      },
+      {
+        "ref": "feeling",
+        "startMs": 12863,
+        "endMs": 17958
+      },
+      {
+        "ref": "interaction",
+        "startMs": 18755,
+        "endMs": 23898
+      }
+    ]
+  }
+}

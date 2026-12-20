@@ -1,0 +1,129 @@
+{
+  "id": "cun-ju",
+  "title": "村居",
+  "version": "1",
+  "dynasty": "清",
+  "attribution": "高鼎",
+  "image": "images/scene.webp",
+  "alt": "绘本插图：早春的乡村，柳枝轻拂，孩子们在草地上放风筝。",
+  "lines": [
+    {
+      "id": "line-1",
+      "text": "草长莺飞二月天，",
+      "pinyin": [
+        "cǎo",
+        "zhǎng",
+        "yīng",
+        "fēi",
+        "èr",
+        "yuè",
+        "tiān"
+      ],
+      "audio": "audio/line-1.mp3"
+    },
+    {
+      "id": "line-2",
+      "text": "拂堤杨柳醉春烟。",
+      "pinyin": [
+        "fú",
+        "dī",
+        "yáng",
+        "liǔ",
+        "zuì",
+        "chūn",
+        "yān"
+      ],
+      "audio": "audio/line-2.mp3"
+    },
+    {
+      "id": "line-3",
+      "text": "儿童散学归来早，",
+      "pinyin": [
+        "ér",
+        "tóng",
+        "sàn",
+        "xué",
+        "guī",
+        "lái",
+        "zǎo"
+      ],
+      "audio": "audio/line-3.mp3"
+    },
+    {
+      "id": "line-4",
+      "text": "忙趁东风放纸鸢。",
+      "pinyin": [
+        "máng",
+        "chèn",
+        "dōng",
+        "fēng",
+        "fàng",
+        "zhǐ",
+        "yuān"
+      ],
+      "audio": "audio/line-4.mp3"
+    }
+  ],
+  "sections": [
+    {
+      "kind": "meaning",
+      "text": "早春二月，草儿长高了，黄莺在天上飞。柳枝轻轻拂着河堤，像喝醉了酒一样。孩子们放学早早回家，趁着东风放风筝。",
+      "audio": "audio/meaning.mp3"
+    },
+    {
+      "kind": "feeling",
+      "text": "春天的乡村又热闹又快乐，孩子们玩得真开心。",
+      "audio": "audio/feeling.mp3"
+    },
+    {
+      "kind": "interaction",
+      "text": "天气好的时候，一起去外面放风筝、看柳树吧。",
+      "audio": "audio/interaction.mp3"
+    }
+  ],
+  "reading": {
+    "src": "audio/reading.mp3",
+    "cues": [
+      {
+        "ref": "line-1",
+        "startMs": 81,
+        "endMs": 1994
+      },
+      {
+        "ref": "line-2",
+        "startMs": 2641,
+        "endMs": 4539
+      },
+      {
+        "ref": "line-3",
+        "startMs": 5178,
+        "endMs": 6994
+      },
+      {
+        "ref": "line-4",
+        "startMs": 7640,
+        "endMs": 9680
+      }
+    ]
+  },
+  "explanation": {
+    "src": "audio/explanation.mp3",
+    "cues": [
+      {
+        "ref": "meaning",
+        "startMs": 75,
+        "endMs": 11910
+      },
+      {
+        "ref": "feeling",
+        "startMs": 12712,
+        "endMs": 17665
+      },
+      {
+        "ref": "interaction",
+        "startMs": 18466,
+        "endMs": 23122
+      }
+    ]
+  }
+}
